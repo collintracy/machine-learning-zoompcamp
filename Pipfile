@@ -12,6 +12,7 @@ scikit-learn = "*"
 seaborn = "*"
 flask = "*"
 gunicorn = "*"
+notebook = "*"
 
 [dev-packages]
 
